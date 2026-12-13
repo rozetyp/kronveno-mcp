@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.kronveno/mcp",
+  "title": "Kronveno",
+  "description": "Where AI engines cite you, and what to write to get cited. GEO/AEO measurement for agents.",
+  "repository": {
+    "url": "https://github.com/rozetyp/kronveno-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://kronveno.com/docs",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kronveno.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer YOUR_KEY. Listing tools needs no key; running one does. Free trial key (100 credits, no card) at https://kronveno.com/trial",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

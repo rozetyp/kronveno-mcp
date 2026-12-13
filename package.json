@@ -1,0 +1,25 @@
+{
+  "name": "kronveno-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for GEO/AEO measurement: which domains Gemini, ChatGPT and Google cite or rank for a query, whether AI knows and describes your brand correctly, and which queries you are missing. Stdio bridge to the hosted server at https://kronveno.com/mcp.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "kronveno-mcp": "dist/index.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "geo", "aeo", "generative-engine-optimization", "answer-engine-optimization", "ai-search", "ai-visibility", "llm-citations", "seo", "gemini", "chatgpt"],
+  "author": "kronveno.com",
+  "license": "MIT",
+  "homepage": "https://kronveno.com/docs",
+  "bugs": { "url": "https://github.com/rozetyp/kronveno-mcp/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/rozetyp/kronveno-mcp.git" },
+  "dependencies": { "@modelcontextprotocol/sdk": "1.29.0" },
+  "devDependencies": { "@types/node": "^22.0.0", "typescript": "^5.5.0" },
+  "engines": { "node": ">=18" }
+}
